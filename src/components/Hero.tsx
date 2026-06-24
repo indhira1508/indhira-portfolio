@@ -199,7 +199,7 @@ export default function Hero() {
               transition={{ delay: 0.55 }}
               className="glass rounded-2xl p-5"
             >
-              <p className="mb-4 font-mono text-xs text-faint">// skill breakdown</p>
+              <p className="mb-4 font-mono text-xs text-faint">{"// skill breakdown"}</p>
               <div className="space-y-4">
                 {skillGroups.slice(0, 4).map((group) => (
                   <div key={group.label}>
@@ -229,7 +229,7 @@ export default function Hero() {
               transition={{ delay: 0.65 }}
               className="glass rounded-2xl p-5"
             >
-              <p className="mb-3 font-mono text-xs text-faint">// current role</p>
+              <p className="mb-3 font-mono text-xs text-faint">{"// current role"}</p>
               <div className="flex items-start justify-between gap-2">
                 <div>
                   <p className="text-sm font-semibold text-ink">{experience[0].role}</p>
